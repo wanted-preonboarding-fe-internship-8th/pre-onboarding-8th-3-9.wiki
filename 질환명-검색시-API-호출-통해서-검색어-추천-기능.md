@@ -4,7 +4,7 @@
 
  initialState 작성 후, useReducer를 사용하여 ‘FETCHING’, ‘FETCHED’, ‘FETCH_ERROR’ case를 분류 하였습니다. 위의 사항을  api binding 시 적용했습니다.
 
-- useFetch
+- useFetch.ts
     
     ```jsx
     const [state, dispatch] = useReducer(
